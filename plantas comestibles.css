@@ -1,0 +1,85 @@
+body{
+
+
+     background: url("../IMAGENES/2.jpg");
+}
+div{
+
+    width: 80%;  
+    background: #f59edb;
+    height: 150px;
+    margin: 50px;
+    padding: 50px;
+    border: 10px dotted #fa4bc0;
+
+}
+
+a{
+    font-size: 20px;
+    text-decoration: dotted;
+    margin: 20px;
+    background-color: rgb(220, 245, 152);
+    padding: 20px;
+    display: inline block; 
+    color: rgb(230, 34, 171);
+    box-shadow: 8px 8px 8px rgb(245, 29, 245)
+
+} 
+
+a:hover {
+    box-shadow: 4px 4px 4px rgb(104, 219, 248);
+    background: #fc61f4;
+    color:rgb(238, 233, 238);
+   
+
+}
+
+a:active{
+
+    box-shadow: none;
+    background: #83f09e;
+    color: rgb(245, 14, 14);
+
+}
+
+
+h1{
+
+    color: rgb(214, 211, 38);
+    text-align: left;
+    font-size: 40px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+
+ h2{
+
+    color:rgb(39, 77, 112);
+    text-align: left;
+    font-size: 30px;
+    font-family:Arial, Helvetica, sans-serif;
+
+
+    
+}
+
+
+p{
+
+    color:rgb(238, 92, 8);
+    text-align:initial;
+    font-size: 22px;
+    font-family:sans-serif;
+}
+
+
+
+img{
+
+  width: 350px;
+  height: 250px;
+  margin: 25px;
+  align-items: center;
+  border-radius: 75px;
+  border: 10px dashed #f1f524;
+}
